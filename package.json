@@ -32,7 +32,7 @@
   "dependencies": {
     "@u4/adbkit": "^5.3.0",
     "chalk": "^6.0.1",
-    "inquirer": "^16.0.0",
+    "inquirer": "^16.0.1",
     "tar": "^8.1.8"
   }
 }
